@@ -259,6 +259,7 @@ def step(particles: tuple[Particle, ...], width: int, height: int, sim_time: flo
 
 
 def render(win: curses.window, particles: tuple[Particle, ...], width: int, height: int):
+    curses.curs_set(0)
     win.clear()
     D = np.zeros([width, height], dtype=np.float64)
     for p in particles:
